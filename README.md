@@ -1,8 +1,8 @@
-# SNEEstyle
+# NSstyle
 
-An R package containing useful functions for implementing SNEE style.
+An R package containing useful functions for implementing Norfolk and Suffolk ICS IF style.
 
-## SNEE colours and palettes
+## NS colours and palettes
 
 ### Colours
 
@@ -30,74 +30,66 @@ An R package containing useful functions for implementing SNEE style.
 
 ## R Installation
 
-You can install the R package:
-
-- v2.0.3 directly from GitHub with:
+You can install the R package directly from GitHub with:
 
 ``` r
-devtools::install_github('Norfolk-Suffolk-ICS/SNEEstyle')', ref = 'v2.0.3', force = TRUE, build_vignettes = TRUE)
-```
-
--   the latest development version directly from GitHub with
-
-``` r
-devtools::install_github('Norfolk-Suffolk-ICS/SNEEstyle')', force = TRUE, build_vignettes = TRUE)
+devtools::install_github('Norfolk-Suffolk-ICS/NSstyle')', force = TRUE, build_vignettes = TRUE)
 ```
 
 If you are prompted to update packages during the install process, choose "None" as this can stop the install.
 
-Run `library(SNEEstyle)` to load the functions and make them available in your current R session.
+Run `library(NSstyle)` to load the functions and make them available in your current R session.
 
-## Using SNEEstyle in R
+## Using NSstyle in R
 
-Below are quick examples of how SNEEstyle can be used.
+Below are quick examples of how NSstyle can be used.
 
-### Finding SNEE colour codes
+### Finding NS colour codes
 
--   You can return all SNEE colour codes with:
+-   You can return all NS colour codes with:
 
 ``` r
-library(SNEEtools)
+library(NStools)
 
-SNEE_colour()
+NS_colour()
 ```
 
 -   You can return specific colour codes by name with:
 
 ``` r
-library(SNEEtools)
+library(NStools)
 
-SNEE_colour(c("green", "lightgreen2"))
+NS_colour(c("green", "lightgreen2"))
 ```
 
 -   You can return colour palette codes by palette name with:
 
 ``` r
-library(SNEEtools)
+library(NStools)
 
-SNEE_colour(palette = "greens")
+NS_colour(palette = "greens")
 ```
 
-### Adding SNEE theme to plots
+### Adding NS theme to plots
 
--   You can apply SNEE theme and colours to your plots with:
+-   You can apply NS theme and colours to your plots with:
 
 ``` r
 library(ggplot2)
-library(SNEEtools)
+library(NStools)
 
 ggplot(iris, aes(x = Sepal.Width, y = Sepal.Length, colour = Species)) +
     geom_point() +
-    scale_colour_SNEE("greens") +
-    SNEE_theme()
+    scale_colour_NS("greens") +
+    NS_theme()
 ```
 
-### Creating a SNEE themed quarto presentation
+### Creating a NS themed quarto presentation
 
-- You can create a quarto document or presentation based on existing SNEE templates with:
+- You can create a quarto document or presentation based on existing NS templates with:
 
 ``` r
-libary(SNEEstyle)
+libary(NSstyle)
 
-SNEE_quarto_setup(type = "presentation", format = "html", "outputs", "draft1")
+NS_quarto_setup(type = "presentation", format = "html", "outputs", "draft1")
 ```
