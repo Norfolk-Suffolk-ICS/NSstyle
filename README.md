@@ -49,7 +49,7 @@ Below are quick examples of how NSstyle can be used.
 -   You can return all NS colour codes with:
 
 ``` r
-library(NStools)
+library(NSstyle)
 
 NS_colour()
 ```
@@ -57,7 +57,7 @@ NS_colour()
 -   You can return specific colour codes by name with:
 
 ``` r
-library(NStools)
+library(NSstyle)
 
 NS_colour(c("green", "lightgreen2"))
 ```
@@ -65,7 +65,7 @@ NS_colour(c("green", "lightgreen2"))
 -   You can return colour palette codes by palette name with:
 
 ``` r
-library(NStools)
+library(NSstyle)
 
 NS_colour(palette = "greens")
 ```
@@ -76,7 +76,7 @@ NS_colour(palette = "greens")
 
 ``` r
 library(ggplot2)
-library(NStools)
+library(NSstyle)
 
 ggplot(iris, aes(x = Sepal.Width, y = Sepal.Length, colour = Species)) +
     geom_point() +
