@@ -1,5 +1,5 @@
 ---
-title: "SNEE document template"
+title: "NS document template"
 date: today
 date-format: "MMM YYYY"
 format: 
@@ -17,7 +17,7 @@ number-sections: true
 ---
 
 ```{r}
-#remotes::install_git('https://git.apps.axym.co.uk/snee.SNEE_ICS/SNEEstyle', ref = 'v2.0.0', force = TRUE, build_vignettes = TRUE)
-library(SNEEstyle)
-SNEE_logo(size = 600)
+#remotes::install_git('https://git.apps.axym.co.uk/Norfolk-Suffolk-ICS/NSstyle', ref = 'v2.0.0', force = TRUE, build_vignettes = TRUE)
+library(NSstyle)
+NS_logo(size = 600)
 ```

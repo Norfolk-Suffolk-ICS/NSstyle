@@ -1,8 +1,8 @@
 ---
-title: "Styling Plots for SNEE Intelligence Function with SNEEstyle"
+title: "Styling Plots for Norfolk and Suffolk Intelligence Function with NSstyle"
 output: rmarkdown::html_vignette
 vignette: >
-  %\VignetteIndexEntry{Styling Plots for SNEE Intelligence Function with SNEEstyle}
+  %\VignetteIndexEntry{Styling Plots for NS Intelligence Function with NSstyle}
   %\VignetteEngine{knitr::rmarkdown}
   %\VignetteEncoding{UTF-8}
 ---
@@ -16,41 +16,41 @@ knitr::opts_chunk$set(
 
 This vignette is a work in progress. Feedback welcome.
 
-### Applying SNEE theme to plots
+### Applying NS theme to plots
 
-The below plot demonstrates the basic ggplot formatting. SNEE IF has specific guidelines around how plots should look. It would be cumbersome to apply all these guidelines in each ggplot call and so \code{SNEEstyle::SNEE_theme()} exists.
+The below plot demonstrates the basic ggplot formatting. NS IF has specific guidelines around how plots should look. It would be cumbersome to apply all these guidelines in each ggplot call and so \code{NSstyle::NS_theme()} exists.
 
 ```{r plainplot, warning=FALSE, message=FALSE, error=FALSE}
-library(SNEEstyle)
+library(NSstyle)
 library(ggplot2)
 
 ggplot(iris, aes(Sepal.Width, Sepal.Length, colour = Species)) +
   geom_point()
 ```
 
-\code{SNEE_theme()} can be applied to any plot but it's default settings are best suited to standard plots such as line and bar. More complex plots may require further refinements.
+\code{NS_theme()} can be applied to any plot but it's default settings are best suited to standard plots such as line and bar. More complex plots may require further refinements.
 
-To apply \code{SNEE_theme()} to your plots simply include it as an additional step in ggplot like the below.
+To apply \code{NS_theme()} to your plots simply include it as an additional step in ggplot like the below.
 
-```{r SNEEstyle, warning=FALSE, message=FALSE, error=FALSE}
-library(SNEEstyle)
+```{r NSstyle, warning=FALSE, message=FALSE, error=FALSE}
+library(NSstyle)
 library(ggplot2)
 
 ggplot(iris, aes(Sepal.Width, Sepal.Length, colour = Species)) +
   geom_point() +
-  SNEE_theme()
+  NS_theme()
 ```
 
-### Adding SNEE colours to plots
+### Adding NS colours to plots
 
-\code{SNEE_theme()} changes many aspects of the plot but colours of items in the plot area must be changed separately. \code{SNEEstyle::scale_colour_SNEE} and\code{SNEEstyle::scale_fill_SNEE} exist for this purpose. They call the SNEE colour palettes and apply them to your plot.
+\code{NS_theme()} changes many aspects of the plot but colours of items in the plot area must be changed separately. \code{NSstyle::scale_colour_NS} and\code{NSstyle::scale_fill_NS} exist for this purpose. They call the NS colour palettes and apply them to your plot.
 
-```{r SNEEscales, warning=FALSE, message=FALSE, error=FALSE}
-library(SNEEstyle)
+```{r NSscales, warning=FALSE, message=FALSE, error=FALSE}
+library(NSstyle)
 library(ggplot2)
 
 ggplot(iris, aes(Sepal.Width, Sepal.Length, colour = Species)) +
   geom_point() +
-  scale_colour_SNEE("qual") +
-  SNEE_theme()
+  scale_colour_NS("qual") +
+  NS_theme()
 ```
