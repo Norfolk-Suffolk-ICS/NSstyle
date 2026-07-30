@@ -1,18 +1,18 @@
-# SNEE Palette
+# NS Palette
 #
 # This function is not exported. It generates the colour palettes that are used
-# in scale_fill_SNEE and scale_colour_SNEE
+# in scale_fill_NS and scale_colour_NS
 #
 # @param palette Name of palette.
 # @param reverse Sets order of colours. To reverse default order use \code{reverse = TRUE}.
 
-SNEE_palette <- function(palette = c("greens", "purples", "pinks", "blues",
+NS_palette <- function(palette = c("greens", "purples", "pinks", "blues",
                                      "yellows", "diverge", "qual"),
                          reverse = FALSE) {
 
   `%notin%` <- Negate(`%in%`)
 
-  palette_choice <- SNEE_palettes[[palette]]
+  palette_choice <- NS_palettes[[palette]]
 
   function(n) {
 

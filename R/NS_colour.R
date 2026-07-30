@@ -1,9 +1,9 @@
-#' @rdname SNEE_colour
-#' @name SNEE_colour
-#' @title SNEE colour
+#' @rdname NS_colour
+#' @name NS_colour
+#' @title NS colour
 #'
 #' @description
-#' This function returns the colours that are used in the SNEE theme as
+#' This function returns the colours that are used in the NS theme as
 #' a named vector of RGB values in hexadecimal form.
 #'
 #' If no arguments are passed to the function, then all of the colours are
@@ -24,13 +24,13 @@
 #'
 #' @examples
 #' # show all of the colours
-#' SNEE_colour()
+#' NS_colour()
 #' # or, just show some colours
-#' SNEE_colour("green")
+#' NS_colour("green")
 #' # or, select a single palette
-#' SNEE_colour(palette = "greens")
+#' NS_colour(palette = "greens")
 
-SNEE_colour <- function(...,
+NS_colour <- function(...,
                           named = FALSE,
                           palette = c(
                             NA,
@@ -52,10 +52,10 @@ SNEE_colour <- function(...,
   if (is.na(pallete)) {
     # if no colour's have been specified, then select all
     if (length(dots) < 1) {
-      dots <- names(SNEE_colours)
+      dots <- names(NS_colours)
     }
 
-    return_colours <- SNEE_colours[dots]
+    return_colours <- NS_colours[dots]
 
     # remove names from colours
     if (!named) {
@@ -84,7 +84,7 @@ SNEE_colour <- function(...,
                     )
 
   # return the colours from the selected palette
-  return_palette_colours <- SNEE_colours[colours]
+  return_palette_colours <- NS_colours[colours]
 
   # remove names from colours
   if (!named) {

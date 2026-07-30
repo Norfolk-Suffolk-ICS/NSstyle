@@ -1,6 +1,6 @@
-#' @rdname SNEE_quarto_setup
-#' @name SNEE_quarto_setup
-#' @title SNEE quarto setup
+#' @rdname NS_quarto_setup
+#' @name NS_quarto_setup
+#' @title NS quarto setup
 #'
 #' @description
 #' Creates a quarto document or presentation template and stores in new or existing project folder
@@ -14,14 +14,14 @@
 #'
 NULL
 #' @export
-#' @importFrom fs dir_exists dir_create file_exists file_copy
+#' @importFrom fs dir_exists dir_create file_exists file_copy utils
 #' @examples
 #' \dontrun{# Create quarto html presentation "draft1.qmd" in "outputs" folder of project
-#' library(SNEEstyle)
-#' SNEE_quarto_setup(type = "presentation", format = "html", "outputs", "draft1")}
-#' @rdname SNEE_logo
+#' library(NSstyle)
+#' NS_quarto_setup(type = "presentation", format = "html", "outputs", "draft1")}
+#' @rdname NS_quarto_setup
 
-SNEE_quarto_setup <- function(type = c("document", "presentation"),
+NS_quarto_setup <- function(type = c("document", "presentation"),
                               format = c("html", "office"),
                               file_path,
                               file_name) {
@@ -45,35 +45,35 @@ SNEE_quarto_setup <- function(type = c("document", "presentation"),
     if (type == "presentation") {
 
 
-      if (!fs::file_exists(paste0(out_dir, "/", "SNEE_IF_logo.png"))) {
-        fs::file_copy(system.file("images/SNEE_IF_logo.png", package = "SNEEstyle"),
+      if (!fs::file_exists(paste0(out_dir, "/", "NS_IF_logo.png"))) {
+        fs::file_copy(system.file("images/NS_IF_logo.png", package = "NSstyle"),
                       out_dir)
       }
 
-      if (!fs::file_exists(paste0(out_dir, "/", "SNEE_IF_background.png"))) {
-        fs::file_copy(system.file("images/SNEE_IF_background.png", package = "SNEEstyle"),
+      if (!fs::file_exists(paste0(out_dir, "/", "NS_IF_background.png"))) {
+        fs::file_copy(system.file("images/NS_IF_background.png", package = "NSstyle"),
                       out_dir)
       }
 
       if (!fs::file_exists(paste0(out_dir, "/", "custom.scss"))) {
-        fs::file_copy(system.file("themes/custom.scss", package = "SNEEstyle"),
+        fs::file_copy(system.file("themes/custom.scss", package = "NSstyle"),
                       out_dir)
       }
 
       if (!fs::file_exists(paste0(out_dir, "/", file_name))) {
-        fs::file_copy(system.file("templates/SNEE_html_presentation_template.qmd", package = "SNEEstyle"),
+        fs::file_copy(system.file("templates/NS_html_presentation_template.qmd", package = "NSstyle"),
                       paste0(out_dir, "/", file_name, ".qmd"))
       }
 
     } else {
 
       if (!fs::file_exists(paste0(out_dir, "/", file_name))) {
-        fs::file_copy(system.file("templates/SNEE_html_document_template.qmd", package = "SNEEstyle"),
+        fs::file_copy(system.file("templates/NS_html_document_template.qmd", package = "NSstyle"),
                       paste0(out_dir, "/", file_name, ".qmd"))
       }
 
       if (!fs::file_exists(paste0(out_dir, "/", "custom.scss"))) {
-        fs::file_copy(system.file("themes/custom.scss", package = "SNEEstyle"),
+        fs::file_copy(system.file("themes/custom.scss", package = "NSstyle"),
                       out_dir)
       }
 
@@ -83,19 +83,19 @@ SNEE_quarto_setup <- function(type = c("document", "presentation"),
 
     if (type == "presentation"){
 
-      if (!fs::file_exists(paste0(out_dir, "/", "SNEE_ppt_template.pptx"))) {
-        fs::file_copy(system.file("templates/SNEE_ppt_template.pptx", package = "SNEEstyle"),
+      if (!fs::file_exists(paste0(out_dir, "/", "NS_ppt_template.pptx"))) {
+        fs::file_copy(system.file("templates/NS_ppt_template.pptx", package = "NSstyle"),
                       out_dir)
       }
 
       if (!fs::file_exists(paste0(out_dir, "/", file_name))) {
-        fs::file_copy(system.file("templates/SNEE_ppt_presentation_template.qmd", package = "SNEEstyle"),
+        fs::file_copy(system.file("templates/NS_ppt_presentation_template.qmd", package = "NSstyle"),
                       paste0(out_dir, "/", file_name, ".qmd"))
       }
 
     } else {
 
-      stop("SNEE Intelligence Function Word template not yet available")
+      stop("NS Intelligence Function Word template not yet available")
 
     }
 
@@ -103,6 +103,6 @@ SNEE_quarto_setup <- function(type = c("document", "presentation"),
 
   # open the file in the editor
 
-  file.edit(paste0(out_dir, "/", file_name, ".qmd"))
+  utils::file.edit(paste0(out_dir, "/", file_name, ".qmd"))
 
 }

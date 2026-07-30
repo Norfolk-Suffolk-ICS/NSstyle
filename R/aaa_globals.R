@@ -1,11 +1,11 @@
 # global variables are defined in this file. the file has been named such that
 # it will be executed before any other file
 
-# SNEE Theme Colours Vector
+# NS Theme Colours Vector
 #
-# The colours that are used in the SNEE Theme. Non-exported.
+# The colours that are used in the NS Theme. Non-exported.
 
-SNEE_colours <- c(
+NS_colours <- c(
   # Neutrals
   navy = '#064169',
   black = '#231F20',
@@ -44,25 +44,25 @@ SNEE_colours <- c(
   lightyellow2 = '#F3D19A'
 )
 
-# SNEE Theme Palettes Vector
+# NS Theme Palettes Vector
 #
-# The palettes that are used in the SNEE Theme. Non-exported.
+# The palettes that are used in the NS Theme. Non-exported.
 
-SNEE_palettes <- list(
-    greens = list(SNEE_colour("darkgreen2"), SNEE_colour("darkgreen1"), SNEE_colour("green"),
-                              SNEE_colour("lightgreen1"), SNEE_colour("lightgreen2")),
-    purples = list(SNEE_colour("darkpurple2"), SNEE_colour("darkpurple1"), SNEE_colour("purple"),
-                   SNEE_colour("lightpurple1"), SNEE_colour("lightpurple2")),
-    pinks = list(SNEE_colour("darkpink2"), SNEE_colour("darkpink1"), SNEE_colour("pink"),
-                 SNEE_colour("lightpink1"), SNEE_colour("lightpink2")),
-    blues = list(SNEE_colour("darkblue2"), SNEE_colour("darkblue1"), SNEE_colour("blue"),
-                 SNEE_colour("lightblue1"), SNEE_colour("lightblue2")),
-    yellows = list(SNEE_colour("darkyellow2"), SNEE_colour("darkyellow1"), SNEE_colour("yellow"),
-                   SNEE_colour("lightyellow1"), SNEE_colour("lightyellow2")),
-    diverge = list(SNEE_colour("darkgreen2"), SNEE_colour("darkgreen1"), SNEE_colour("green"),
-                   SNEE_colour("lightgreen1"), SNEE_colour("lightgreen2"), SNEE_colour("lightpurple2"),
-                   SNEE_colour("lightpurple1"), SNEE_colour("purple"), SNEE_colour("darkpurple1"),
-                   SNEE_colour("darkpurple2")),
-    qual = list(SNEE_colour("green"), SNEE_colour("purple"), SNEE_colour("pink"), SNEE_colour("blue"),
-                SNEE_colour("yellow"))
+NS_palettes <- list(
+    greens = list(NS_colour("darkgreen2"), NS_colour("darkgreen1"), NS_colour("green"),
+                              NS_colour("lightgreen1"), NS_colour("lightgreen2")),
+    purples = list(NS_colour("darkpurple2"), NS_colour("darkpurple1"), NS_colour("purple"),
+                   NS_colour("lightpurple1"), NS_colour("lightpurple2")),
+    pinks = list(NS_colour("darkpink2"), NS_colour("darkpink1"), NS_colour("pink"),
+                 NS_colour("lightpink1"), NS_colour("lightpink2")),
+    blues = list(NS_colour("darkblue2"), NS_colour("darkblue1"), NS_colour("blue"),
+                 NS_colour("lightblue1"), NS_colour("lightblue2")),
+    yellows = list(NS_colour("darkyellow2"), NS_colour("darkyellow1"), NS_colour("yellow"),
+                   NS_colour("lightyellow1"), NS_colour("lightyellow2")),
+    diverge = list(NS_colour("darkgreen2"), NS_colour("darkgreen1"), NS_colour("green"),
+                   NS_colour("lightgreen1"), NS_colour("lightgreen2"), NS_colour("lightpurple2"),
+                   NS_colour("lightpurple1"), NS_colour("purple"), NS_colour("darkpurple1"),
+                   NS_colour("darkpurple2")),
+    qual = list(NS_colour("green"), NS_colour("purple"), NS_colour("pink"), NS_colour("blue"),
+                NS_colour("yellow"))
   )

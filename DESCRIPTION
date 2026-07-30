@@ -1,9 +1,9 @@
-Package: SNEEstyle
+Package: NSstyle
 Title: Creates SNEE theme and colours for ggplot
-Version: 2.0.3
+Version: 1.0.0
 Author: Eilís Keeble <eilis.keeble@suffolk.gov.uk>
 Maintainer: Eilís Keeble <eilis.keeble@suffolk.gov.uk>
-Description: This package provides functions to apply SNEE style to plots made with ggplot.
+Description: This package provides functions to apply NS style to plots made with ggplot.
 License: MIT + file LICENSE
 Encoding: UTF-8
 Imports:
